@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supinfo.TV - Accueil</title>
+    <link rel="stylesheet" href="CSS/index.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="nav-pill" aria-label="Navigation principale">
+            <div class="nav-left">
+                <a href="index.html" id="scrollTop" class="nav-item" aria-current="page">Accueil</a>
+                <a href="movie.html" class="nav-item">Films</a>
+            </div>
+
+            <div class="nav-right">
+                <div class="search-wrapper">
+                    <form class="search-form" role="search">
+                        <input id="searchInput" class="search-input" type="search" placeholder="Rechercher un film…"
+                            aria-label="Rechercher un film" autocomplete="off">
+                        <button type="submit" class="search-btn" aria-label="Lancer la recherche">
+                            🔍
+                        </button>
+                    </form>
+
+                    <div id="suggestions" class="suggestions" role="listbox"></div>
+                </div>
+
+                <button id="menuToggle" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+                    ☰
+                </button>
+            </div>
+        </nav>
+
+        <div id="mobileMenu" class="mobile-menu" aria-hidden="true">
+            <a href="index.html">Accueil</a>
+            <a href="movie.html">Films</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <img src="Images/fond accueil 2.png" class="hero-bg" alt="Fond cinéma">
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <img src="Images/Supinfo.TV logo blanc.png" class="hero-logo-big" alt="Logo Supinfo.TV">
+            <h1 class="hero-title">Mini Cinéma</h1>
+            <a href="movie.html" class="cta-button">
+                Explorer le catalogue
+            </a>
+        </div>
+    </section>
+
+    <main>
+
+        <section class="section-cat" aria-labelledby="title-tendances">
+            <div class="section-header">
+                <h2 id="title-tendances" class="cat-title">Tendances du moment</h2>
+                <p class="cat-subtitle">Les films les plus regardés actuellement</p>
+            </div>
+
+            <div id="cat-tendances" class="categorie-liste" data-cat="tendances"></div>
+
+            <button class="btn-more" data-cat="tendances">
+                Charger plus
+            </button>
+        </section>
+
+        <section class="section-cat" aria-labelledby="title-boxoffice">
+            <div class="section-header">
+                <h2 id="title-boxoffice" class="cat-title">Box Office</h2>
+                <p class="cat-subtitle">Les plus gros succès mondiaux</p>
+            </div>
+
+            <div id="cat-boxoffice" class="categorie-liste" data-cat="boxoffice"></div>
+
+            <button class="btn-more" data-cat="boxoffice">
+                Charger plus
+            </button>
+        </section>
+
+        <section class="section-cat" aria-labelledby="title-sorties">
+            <div class="section-header">
+                <h2 id="title-sorties" class="cat-title">Sorties récentes</h2>
+                <p class="cat-subtitle">Films récemment sortis ou très attendus</p>
+            </div>
+
+            <div id="cat-sorties" class="categorie-liste" data-cat="sorties"></div>
+
+            <button class="btn-more" data-cat="sorties">
+                Charger plus
+            </button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2025 Supinfo.TV</p>
+    </footer>
+
+    <div id="movieModal" class="modal-overlay" aria-hidden="true">
+        <div class="modal-content" role="dialog" aria-modal="true">
+
+            <button class="modal-close" aria-label="Fermer la fenêtre">✕</button>
+
+            <div class="modal-body">
+                <div class="modal-left">
+                    <img id="modalPoster" alt="">
+                </div>
+
+                <div class="modal-right">
+                    <h2 id="modalTitle"></h2>
+
+                    <div class="modal-meta">
+                        <div id="modalRating" class="modal-stars"></div>
+                        <span id="modalRuntime"></span>
+                    </div>
+
+                    <p id="modalPlot" class="modal-plot"></p>
+
+                    <div class="modal-trailer">
+                        <iframe id="modalTrailer" src="" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="JavaScript/index.js"></script>
+</body>
+
+</html>

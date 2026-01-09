@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/movie.css">
+    <title>Films - Supinfo.TV</title>
+</head>
+
+<body>
+    <header>
+        <nav class="nav-pill" aria-label="Navigation principale">
+            <div class="nav-left">
+                <a href="index.html" class="nav-item">Accueil</a>
+                <a href="movie.html" class="nav-item" aria-current="page">Films</a>
+            </div>
+
+            <div class="nav-right">
+                <div class="search-wrapper">
+                    <form class="search-form" role="search" novalidate>
+                        <input id="searchInput" class="search-input" type="search" placeholder="Rechercher un film…"
+                            aria-label="Rechercher un film" autocomplete="off">
+                        <button type="submit" class="search-btn" aria-label="Lancer la recherche">
+                            🔍
+                        </button>
+                    </form>
+
+                    <div id="suggestions" class="suggestions" role="listbox"></div>
+                </div>
+
+                <button id="menuToggle" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+                    ☰
+                </button>
+            </div>
+        </nav>
+
+        <div id="mobileMenu" class="mobile-menu" aria-hidden="true">
+            <a href="index.html">Accueil</a>
+            <a href="movie.html">Films</a>
+        </div>
+    </header>
+
+    <main id="moviesContainer" aria-live="polite"></main>
+
+    <footer>
+        <p>© 2025 Supinfo.TV</p>
+    </footer>
+
+    <script src="JavaScript/movie.js"></script>
+</body>
+
+</html>
